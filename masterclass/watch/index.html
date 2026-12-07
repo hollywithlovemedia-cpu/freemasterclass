@@ -73,9 +73,40 @@ body.unlocked #watch{display:block}
 .book .inner{background:#f5efe6;color:#151313;border-radius:18px;padding:44px;display:grid;grid-template-columns:1fr auto;gap:36px;align-items:center}
 .book .kicker{font-family:'Inter Tight',sans-serif;font-weight:800;letter-spacing:.2em;font-size:12px;color:#8a6d52}
 .book h2{font-size:clamp(28px,3.4vw,42px);margin:10px 0 14px}
-.book p{margin:0;font-size:16.5px;line-height:1.6;color:#3d3431;max-width:58ch}
+.book p{margin:0 0 12px;font-size:16.5px;line-height:1.6;color:#3d3431;max-width:58ch}
 .book small{display:block;text-align:center;margin-top:16px;font-size:13px;color:#7a6e66}
 
+.kicker{display:inline-block;font-family:'Inter Tight',sans-serif;font-weight:800;letter-spacing:.2em;font-size:12px;color:#8a6d52;margin-bottom:10px}
+.kicker.light{color:#cdb08f}
+.intro .lede{font-size:19px}
+.lede2{margin-top:14px !important;color:#d9c2a5 !important}
+.proof{background:#f5efe6;color:#151313;padding:72px 0 80px;text-align:center}
+.proof h2{font-size:clamp(28px,3.6vw,44px);max-width:20ch;margin:0 auto 36px}
+.wall{columns:3 260px;column-gap:22px;text-align:left}
+.wall img{display:block;width:100%;height:auto;margin:0 0 22px;border-radius:16px;background:#fff;box-shadow:0 14px 30px rgba(0,0,0,.18);break-inside:avoid}
+.wall img:nth-child(3n+1){transform:rotate(-1.2deg)}
+.wall img:nth-child(3n+2){transform:rotate(1deg)}
+.wall-small{margin-top:40px;columns:3 220px}
+.proof .btn{margin-top:18px}
+.learnsec{padding:72px 0}
+.learnsec h2{font-size:clamp(28px,3.6vw,44px);margin-bottom:22px}
+.learnsec .learn{max-width:760px}
+.forwho{max-width:760px;margin:28px 0 0;font-size:17px;line-height:1.6;color:#e6ddd2}
+.forwho b{color:#d9c2a5}
+.about{background:#f5efe6;color:#151313;padding:72px 0}
+.about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px;align-items:center}
+.about-grid img{width:100%;border-radius:22px;box-shadow:0 20px 50px rgba(0,0,0,.25)}
+.about h2{font-size:clamp(30px,3.6vw,46px);margin-bottom:16px}
+.about p{font-size:17px;line-height:1.65;color:#3d3431;margin:0 0 14px;max-width:56ch}
+.about .btn{margin-top:14px}
+.oncall{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:22px}
+.oncall div{background:rgba(245,239,230,.08);border:1px solid rgba(245,239,230,.16);border-radius:18px;padding:22px}
+.oncall b{font-family:'Inter Tight',sans-serif;font-weight:900;font-size:22px;color:#d9c2a5}
+.oncall p{margin:8px 0 0;font-size:15.5px;line-height:1.55;color:#e6ddd2}
+.stickybook{position:fixed;left:0;right:0;bottom:0;z-index:50;background:#151313;border-top:1px solid #2b2525;padding:12px 20px;display:flex;justify-content:center;align-items:center;gap:20px;transform:translateY(110%);visibility:hidden;transition:transform .35s ease,visibility .35s;font-family:'Inter Tight',sans-serif;font-weight:700;font-size:15px;color:#f5efe6}
+.stickybook.show{transform:none;visibility:visible}
+.stickybook .btn{min-height:48px;padding:0 26px;font-size:13px}
+body.unlocked footer{padding-bottom:90px}
 footer{background:#0a0909;color:#a8988a;font-size:12.5px;line-height:1.6;text-align:center;padding:22px 18px 26px}
 footer p{margin:0}
 footer p+p{margin-top:6px}
@@ -88,6 +119,13 @@ footer p+p{margin-top:6px}
   .card{padding:28px 22px}
   .card .btn{padding:0 20px;letter-spacing:.1em}
   .frame{border-width:5px;border-radius:16px}
+  .about-grid{grid-template-columns:1fr;gap:28px}
+  .about-grid img{max-width:360px}
+  .oncall{grid-template-columns:1fr}
+  .proof,.learnsec,.about{padding:52px 0}
+  .stickybook{gap:12px;padding:10px 14px}
+  .stickybook span{display:none}
+  .stickybook .btn{width:100%}
   .book .inner{grid-template-columns:1fr;padding:28px 22px;gap:22px}
   .book .btn{width:100%;padding:0 20px;letter-spacing:.1em}
 }
@@ -108,40 +146,84 @@ footer p+p{margin-top:6px}
 </header>
 
 <!-- ================= THE FORM ================= -->
-<main id="gate" class="gate leather">
+<div id="gate">
+<main class="gate leather">
   <div class="wrap grid">
-    <div>
+    <div class="intro">
       <span class="badge">FREE MASTERCLASS</span>
       <h1>Go from 1&nbsp;→&nbsp;5 <span class="hl">clients a month</span> on socials</h1>
       <p class="lede">For expert service providers ready to turn socials into a steady stream of new clients.</p>
-      <ul class="learn">
-        <li><b>The three questions</b> every stranger answers in her head before she books you</li>
-        <li><b>Why your sales cycle is so long,</b> and how to get her booking in days, not months</li>
-        <li><b>The posting rhythm I give my clients</b> so every single post has a job</li>
-      </ul>
+      <p class="lede lede2">In under an hour I'll show you exactly what to say so a stranger trusts you like she's been referred to you.</p>
     </div>
 
     <form class="card" id="signup" novalidate>
       <h2>Watch it now</h2>
-      <p class="small">Answer one quick question and it opens straight away. Come back on the same phone or laptop any time and it'll pick up where you left off.</p>
+      <p class="small">Answer one quick question and it opens straight away.</p>
 
       <label class="f" for="email">YOUR EMAIL</label>
       <input type="email" id="email" autocomplete="email" required maxlength="120">
 
       <label class="f" for="answer">WHAT WOULD YOU LOVE FOR YOUR SOCIALS TO DO FOR YOUR BUSINESS?</label>
-      <textarea id="answer" rows="3" required maxlength="800" placeholder="Be as honest as you like"></textarea>
+      <textarea id="answer" rows="2" required maxlength="800" placeholder="Be as honest as you like"></textarea>
 
       <label class="consent">
         <input type="checkbox" id="consent" required>
-        <span>I'm happy for Holly With Love to email me the training and follow up about working together. I can unsubscribe any time.</span>
+        <span>I'm happy for Holly With Love to email me about the training and working together. I can unsubscribe any time.</span>
       </label>
 
       <button class="btn btn-dark" type="submit">WATCH THE TRAINING <span class="arrow">→</span></button>
       <p class="err" id="err" role="alert"></p>
-      <p class="fine">Your details stay with me. <a href="/privacy/">Privacy and cookie policy</a></p>
+      <p class="fine">Free · opens instantly · your details stay with me. <a href="/privacy/">Privacy policy</a></p>
     </form>
   </div>
 </main>
+
+<section class="proof">
+  <div class="wrap">
+    <span class="kicker">STRAIGHT FROM MY DMS</span>
+    <h2>What happens when your content starts doing its job</h2>
+    <div class="wall">
+      <img src="/images/t_IMG_2619.jpg" alt="Client message: a dream high ticket pay in full client came in 24 hours after finding her" loading="lazy">
+      <img src="/images/t_IMG_0897.jpg" alt="Client message: 3 new clients secured last month and income well over target" loading="lazy">
+      <img src="/images/t_IMG_4668.jpg" alt="Client message: 3 bookings from story replies in one morning" loading="lazy">
+      <img src="/images/t_IMG_4669.jpg" alt="Client message after the masterclass: money, bookings and insights all up" loading="lazy">
+      <img src="/images/t_IMG_8770.jpg" alt="Client message: signed her highest paying client" loading="lazy">
+      <img src="/images/t_IMG_4221.jpg" alt="Client message: already at 10k in January" loading="lazy">
+      <img src="/images/t_IMG_9931.jpg" alt="Client message: picked up her 4th client today" loading="lazy">
+      <img src="/images/t_IMG_4670.jpg" alt="Client message: posted a picture and got 2 bookings" loading="lazy">
+      <img src="/images/t_IMG_9932.jpg" alt="Client message: got a booking from a reel" loading="lazy">
+    </div>
+    <a class="btn btn-dark" href="#signup" onclick="document.getElementById('email').focus()">I WANT THIS FOR MY CONTENT <span class="arrow">→</span></a>
+  </div>
+</section>
+
+<section class="learnsec leather">
+  <div class="wrap">
+    <span class="kicker light">INSIDE THE TRAINING</span>
+    <h2>What you'll walk away with</h2>
+    <ul class="learn">
+      <li><b>The three questions</b> every stranger answers in her head before she books you, and how to answer them in your content</li>
+      <li><b>Why your sales cycle is so long,</b> and how to get her booking in days, not months</li>
+      <li><b>Your core belief,</b> the one idea that makes you the obvious choice over everyone else in your industry</li>
+      <li><b>The posting rhythm I give my clients</b> so every single post has a job</li>
+    </ul>
+    <p class="forwho"><b>This is for you if</b> you're brilliant at what you do, your clients rave about you, and most of your bookings still come from referrals and word of mouth.</p>
+  </div>
+</section>
+
+<section class="about">
+  <div class="wrap about-grid">
+    <img src="/images/holly_chair.jpg" alt="Holly Newman, content strategist" loading="lazy">
+    <div>
+      <span class="kicker">YOUR STRATEGIST</span>
+      <h2>Hiya, I'm Holly</h2>
+      <p>Content strategist and founder of With Love Media. I've spent 14 years building businesses online, from a high street boutique to a team selling all over the world, and I've been coaching women to do the same since 2016.</p>
+      <p>Seen, Trusted, Chosen is the method I use with coaches, educators and specialists everywhere. This training walks you through it.</p>
+      <a class="btn btn-dark" href="#signup" onclick="document.getElementById('email').focus()">WATCH THE FREE TRAINING <span class="arrow">→</span></a>
+    </div>
+  </div>
+</section>
+</div>
 
 <!-- ================= THE TRAINING ================= -->
 <main id="watch" class="leather">
@@ -149,7 +231,7 @@ footer p+p{margin-top:6px}
     <div class="welcome">
       <span class="badge">FREE MASTERCLASS</span>
       <h1>Welcome in<span id="nameSlot"></span></h1>
-      <p>Grab a brew and your notes. Pause me, rewatch me, take what you need. It's strategy heavy, so give yourself a bit of grace.</p>
+      <p>Grab a brew and your notes. Pause me, rewatch me, take what you need.</p>
     </div>
 
     <div class="frame">
@@ -162,17 +244,35 @@ footer p+p{margin-top:6px}
       <div class="inner">
         <div>
           <span class="kicker">YOUR NEXT STEP</span>
-          <h2 id="bookTitle">Seen your gaps? Let's fix them.</h2>
-          <p>One hour with me. I'll find the gaps in your Seen, Trusted and Chosen, and you'll leave with an action plan to get clients from social media without waiting on referrals. If you go on to join The Standard, I refund the call.</p>
+          <h2 id="bookTitle">Let's look at your content together</h2>
+          <p>You know you're 10/10 at what you do. Right now your content isn't proving it, and you feel it every time a referral month goes quiet.</p>
+          <p>Give me one hour. We'll go through your account together, I'll show you exactly where she's dropping off, and you'll leave knowing what to say and what to post this week. If you join The Standard after, I refund the call.</p>
         </div>
         <div>
-          <a class="btn btn-dark" id="bookBtn" href="#">BOOK YOUR CALL <span class="arrow">→</span></a>
-          <small>Takes two minutes to book</small>
+          <a class="btn btn-dark" id="bookBtn" href="#">BOOK MY CALL <span class="arrow">→</span></a>
+          <small>One hour · £175 · refunded if you join The Standard</small>
         </div>
       </div>
     </section>
+
+    <div class="oncall">
+      <div><b>01</b><p>You tell me where you're at before we speak, so we get straight into it.</p></div>
+      <div><b>02</b><p>We go through your content together and I show you exactly where she's dropping off.</p></div>
+      <div><b>03</b><p>You leave with a plan you can start the same day, yours to keep whatever you decide next.</p></div>
+    </div>
+
+    <div class="wall wall-small">
+      <img src="/images/t_IMG_2619.jpg" alt="Client message: a dream high ticket client came in 24 hours after finding her" loading="lazy">
+      <img src="/images/t_IMG_4668.jpg" alt="Client message: 3 bookings from story replies" loading="lazy">
+      <img src="/images/t_IMG_8770.jpg" alt="Client message: signed her highest paying client" loading="lazy">
+    </div>
   </div>
 </main>
+
+<div class="stickybook" id="stickyBook" aria-hidden="true">
+  <span>Ready for me to look at yours?</span>
+  <a class="btn btn-light" id="stickyBtn" href="#">BOOK MY CALL <span class="arrow">→</span></a>
+</div>
 
 <footer>
   <p>© <span id="yr">2026</span> With Love Media Ltd · Registered in England and Wales, company number 14696326</p>
@@ -265,7 +365,7 @@ var CONFIG = {
   function unlock(isReturn){
     document.body.classList.add("unlocked");
     if (firstName) $("nameSlot").textContent = ", " + firstName;
-    $("bookBtn").href = CONFIG.BOOKING_URL;
+    $("bookBtn").href = CONFIG.BOOKING_URL; $("stickyBtn").href = CONFIG.BOOKING_URL;
     loadVideo();
     window.scrollTo(0,0);
     if (isReturn) send("return_visit");
@@ -325,6 +425,12 @@ var CONFIG = {
   document.addEventListener("visibilitychange", function(){
     if (document.visibilityState === "hidden" && started) { store.set("hwl_pos_" + leadId, video.currentTime); send("left_page"); }
   });
+
+  var sticky = $("stickyBook"), stickyShown = false;
+  function showSticky(){ if (stickyShown) return; stickyShown = true; sticky.classList.add("show"); sticky.setAttribute("aria-hidden","false"); }
+  $("stickyBtn").addEventListener("click", function(){ send("book_click", {where: "sticky"}); pixel("trackCustom", "BookCallClick"); });
+  video.addEventListener("timeupdate", function(){ if (video.duration && furthest / video.duration >= 0.4) showSticky(); });
+  video.addEventListener("ended", showSticky);
 
   $("bookBtn").addEventListener("click", function(){
     send("book_click");
