@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Watch the free masterclass | Holly With Love</title>
+<meta name="description" content="Free 60 minute content strategy training from Holly With Love. Seen, Trusted, Chosen.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/images/logo_submark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0f0d0d;color:#f5efe6;font-family:Inter,system-ui,sans-serif;-webkit-text-size-adjust:100%}
+a{color:#d9c2a5}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.marquee{overflow:hidden;white-space:nowrap;background:#cdb08f;color:#151313;padding:12px 0;font-family:'Inter Tight',sans-serif;font-weight:800;letter-spacing:.22em;font-size:13px}
+.track{display:inline-flex;gap:48px;padding-right:48px;animation:scroll 28s linear infinite}
+@keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+header{background:#0f0d0d;padding:18px 24px;border-bottom:1px solid #2b2525;display:flex;justify-content:space-between;align-items:center}
+header img{height:52px;width:auto;display:block}
+header span{font-family:'Inter Tight',sans-serif;font-weight:800;letter-spacing:.2em;font-size:12px;color:#d9c2a5}
+.leather{background:linear-gradient(rgba(12,10,9,.55),rgba(12,10,9,.72)),url(/images/tex_leather.jpg) center/cover}
+h1,h2{font-family:'Inter Tight',sans-serif;font-weight:900;text-transform:uppercase;line-height:.98;letter-spacing:-.01em;margin:0;text-wrap:balance}
+.badge{display:inline-block;background:#d9c2a5;color:#151313;font-family:'Inter Tight',sans-serif;font-weight:900;font-size:clamp(20px,2.6vw,30px);letter-spacing:.02em;padding:10px 24px;border-radius:12px;transform:rotate(-2deg);box-shadow:0 10px 24px rgba(0,0,0,.4)}
+.hl{color:#d9c2a5}
+
+/* ---------- the form ---------- */
+.gate{padding:64px 0 96px}
+.gate .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.gate h1{font-size:clamp(38px,5.4vw,66px);margin:26px 0 22px}
+.gate .lede{font-size:18px;line-height:1.6;color:#e6ddd2;max-width:40ch;margin:0}
+.learn{list-style:none;padding:0;margin:30px 0 0}
+.learn li{position:relative;padding:14px 0 14px 34px;border-top:1px solid rgba(245,239,230,.14);font-size:16px;line-height:1.5;color:#e6ddd2}
+.learn li:last-child{border-bottom:1px solid rgba(245,239,230,.14)}
+.learn li::before{content:"✦";position:absolute;left:4px;top:14px;color:#d9c2a5}
+.learn b{color:#f5efe6}
+.card{background:#f5efe6;color:#151313;border-radius:22px;padding:36px 32px;box-shadow:0 30px 70px rgba(0,0,0,.55)}
+.card h2{font-size:28px;margin-bottom:10px}
+.card .small{font-size:15px;line-height:1.55;color:#4a403b;margin:0 0 18px}
+label.f{display:block;font-family:'Inter Tight',sans-serif;font-weight:800;font-size:12px;letter-spacing:.14em;line-height:1.5;margin:16px 0 8px}
+input[type=email],textarea{width:100%;resize:vertical;font:inherit;font-size:17px;padding:15px 18px;border:1.5px solid #cdb08f;border-radius:14px;background:#fff;color:#151313;outline:none}
+input[type=email]:focus,textarea:focus{border-color:#151313;box-shadow:0 0 0 4px rgba(21,19,19,.1)}
+.consent{display:flex;gap:12px;align-items:flex-start;margin-top:18px;font-size:14px;line-height:1.5;color:#4a403b;cursor:pointer}
+.consent input{margin-top:3px;width:18px;height:18px;accent-color:#151313;flex:none}
+.btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:14px;min-height:60px;padding:0 38px;border:0;cursor:pointer;text-decoration:none;font-family:'Inter Tight',sans-serif;font-weight:800;letter-spacing:.14em;font-size:15px;border-radius:999px;transition:transform .2s ease,box-shadow .2s ease,background .2s ease}
+.btn .arrow{transition:transform .25s ease}
+.btn:hover .arrow{transform:translateX(6px)}
+.btn-dark{background:#151313;color:#f5efe6;box-shadow:0 8px 0 #d9c2a5}
+.btn-dark:hover{background:#8a6d52;transform:translateY(-3px);box-shadow:0 11px 0 #d9c2a5}
+.btn-light{background:#f5efe6;color:#151313;box-shadow:0 8px 0 #cdb08f}
+.btn-light:hover{background:#d9c2a5;transform:translateY(-3px);box-shadow:0 11px 0 #cdb08f}
+.btn:focus-visible{outline:3px solid #cdb08f;outline-offset:4px}
+.card .btn{width:100%;margin-top:22px}
+.err{color:#9b3d2f;font-size:14px;margin:14px 0 0;min-height:1em}
+.fine{font-size:12.5px;color:#7a6e66;margin:14px 0 0}
+.fine a{color:#4a403b}
+
+/* ---------- the training ---------- */
+#watch{display:none;padding:56px 0 96px}
+body.unlocked #gate{display:none}
+body.unlocked #watch{display:block}
+.welcome{text-align:center;margin-bottom:36px}
+.welcome h1{font-size:clamp(34px,5vw,60px);margin:22px 0 14px}
+.welcome p{max-width:56ch;margin:0 auto;font-size:17px;line-height:1.6;color:#e6ddd2}
+.frame{position:relative;aspect-ratio:16/9;border-radius:24px;overflow:hidden;border:8px solid #f5efe6;box-shadow:0 30px 70px rgba(0,0,0,.6);background:#000}
+.frame video{display:block;width:100%;height:100%;background:#000}
+.resume{display:none;text-align:center;margin:16px 0 0;font-size:15px;color:#d9c2a5}
+.resume button{background:none;border:0;color:#f5efe6;font:inherit;font-weight:600;text-decoration:underline;cursor:pointer;margin-left:6px}
+.steps{display:flex;justify-content:center;gap:22px;margin-top:24px;font-family:'Inter Tight',sans-serif;font-weight:800;letter-spacing:.22em;font-size:12px;color:#cdb08f}
+
+.book{margin-top:64px;border-radius:24px;padding:12px;background:url(/images/tile_leodark.jpg) 0 0/520px auto}
+.book .inner{background:#f5efe6;color:#151313;border-radius:18px;padding:44px;display:grid;grid-template-columns:1fr auto;gap:36px;align-items:center}
+.book .kicker{font-family:'Inter Tight',sans-serif;font-weight:800;letter-spacing:.2em;font-size:12px;color:#8a6d52}
+.book h2{font-size:clamp(28px,3.4vw,42px);margin:10px 0 14px}
+.book p{margin:0;font-size:16.5px;line-height:1.6;color:#3d3431;max-width:58ch}
+.book small{display:block;text-align:center;margin-top:16px;font-size:13px;color:#7a6e66}
+
+footer{background:#0a0909;color:#a8988a;font-size:12.5px;line-height:1.6;text-align:center;padding:22px 18px 26px}
+footer p{margin:0}
+footer p+p{margin-top:6px}
+
+@media (max-width:880px){
+  header img{height:42px}
+  header span{display:none}
+  .gate{padding:40px 0 64px}
+  .gate .grid{grid-template-columns:1fr;gap:36px}
+  .card{padding:28px 22px}
+  .card .btn{padding:0 20px;letter-spacing:.1em}
+  .frame{border-width:5px;border-radius:16px}
+  .book .inner{grid-template-columns:1fr;padding:28px 22px;gap:22px}
+  .book .btn{width:100%;padding:0 20px;letter-spacing:.1em}
+}
+@media (prefers-reduced-motion:reduce){.track{animation:none}}
+</style>
+<script src="/consent.js" defer></script>
+</head>
+<body>
+
+<div class="marquee" aria-hidden="true"><div class="track">
+  <span>FREE TRAINING</span><span>✦</span><span>SEEN</span><span>✦</span><span>TRUSTED</span><span>✦</span><span>CHOSEN</span><span>✦</span><span>YOU'RE A 10/10 AND YOUR CONTENT SHOULD PROVE IT</span><span>✦</span>
+  <span>FREE TRAINING</span><span>✦</span><span>SEEN</span><span>✦</span><span>TRUSTED</span><span>✦</span><span>CHOSEN</span><span>✦</span><span>YOU'RE A 10/10 AND YOUR CONTENT SHOULD PROVE IT</span><span>✦</span>
+</div></div>
+
+<header>
+  <a href="/"><img src="/images/logo_mainlogo.png" alt="Holly With Love"></a>
+  <span>CONTENT STRATEGIST</span>
+</header>
+
+<!-- ================= THE FORM ================= -->
+<main id="gate" class="gate leather">
+  <div class="wrap grid">
+    <div>
+      <span class="badge">FREE MASTERCLASS</span>
+      <h1>Go from 1&nbsp;→&nbsp;5 <span class="hl">clients a month</span> on socials</h1>
+      <p class="lede">For expert service providers ready to turn socials into a steady stream of new clients.</p>
+      <ul class="learn">
+        <li><b>The three questions</b> every stranger answers in her head before she books you</li>
+        <li><b>Why your sales cycle is so long,</b> and how to get her booking in days, not months</li>
+        <li><b>The posting rhythm I give my clients</b> so every single post has a job</li>
+      </ul>
+    </div>
+
+    <form class="card" id="signup" novalidate>
+      <h2>Watch it now</h2>
+      <p class="small">Answer one quick question and it opens straight away. I'll email you your link too, so you can come back to it.</p>
+
+      <label class="f" for="email">YOUR EMAIL</label>
+      <input type="email" id="email" autocomplete="email" required maxlength="120">
+
+      <label class="f" for="answer">WHAT WOULD YOU LOVE FOR YOUR SOCIALS TO DO FOR YOUR BUSINESS?</label>
+      <textarea id="answer" rows="3" required maxlength="800" placeholder="Be as honest as you like"></textarea>
+
+      <label class="consent">
+        <input type="checkbox" id="consent" required>
+        <span>I'm happy for Holly With Love to email me the training and follow up about working together. I can unsubscribe any time.</span>
+      </label>
+
+      <button class="btn btn-dark" type="submit">WATCH THE TRAINING <span class="arrow">→</span></button>
+      <p class="err" id="err" role="alert"></p>
+      <p class="fine">Your details stay with me. <a href="/privacy/">Privacy and cookie policy</a></p>
+    </form>
+  </div>
+</main>
+
+<!-- ================= THE TRAINING ================= -->
+<main id="watch" class="leather">
+  <div class="wrap">
+    <div class="welcome">
+      <span class="badge">FREE MASTERCLASS</span>
+      <h1>Welcome in<span id="nameSlot"></span></h1>
+      <p>Grab a brew and your notes. Pause me, rewatch me, take what you need. It's strategy heavy, so give yourself a bit of grace.</p>
+    </div>
+
+    <div class="frame">
+      <video id="video" controls playsinline preload="metadata" controlslist="nodownload" oncontextmenu="return false;" poster="/masterclass/video/poster.jpg"></video>
+    </div>
+    <p class="resume" id="resume">You stopped at <span id="resumeAt"></span>.<button type="button" id="resumeBtn">Carry on from there</button></p>
+    <div class="steps"><span>SEEN</span><span>✦</span><span>TRUSTED</span><span>✦</span><span>CHOSEN</span></div>
+
+    <section class="book" aria-labelledby="bookTitle">
+      <div class="inner">
+        <div>
+          <span class="kicker">YOUR NEXT STEP</span>
+          <h2 id="bookTitle">Seen your gaps? Let's fix them.</h2>
+          <p>One hour with me. I'll find the gaps in your Seen, Trusted and Chosen, and you'll leave with an action plan to get clients from social media without waiting on referrals. If you go on to join The Standard, I refund the call.</p>
+        </div>
+        <div>
+          <a class="btn btn-dark" id="bookBtn" href="#">BOOK YOUR CALL <span class="arrow">→</span></a>
+          <small>Takes two minutes to book</small>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <p>© <span id="yr">2026</span> With Love Media Ltd · Registered in England and Wales, company number 14696326</p>
+  <p><a href="/privacy/">Privacy and cookie policy</a> · <a href="#" onclick="window.hwlCookieSettings&&hwlCookieSettings(event)">Cookie settings</a></p>
+</footer>
+
+<script>
+/* ======================= SETTINGS ======================= */
+var CONFIG = {
+  // The web app link from your Google Sheet (ends in /exec)
+  TRACKING_URL: "PASTE_YOUR_GOOGLE_SCRIPT_URL_HERE",
+
+  // The training video, stored on this website in small pieces
+  VIDEO_URL: "/masterclass/video/training.m3u8",
+
+  // Your strategy call on Stan
+  BOOKING_URL: "https://stan.store/Withlove/p/book-a-11-call-with-me-4d7kz?utm_source=hollywithlove&utm_medium=masterclass&utm_campaign=free_masterclass"
+};
+/* ======================================================== */
+
+(function(){
+  "use strict";
+  var $ = function(id){ return document.getElementById(id); };
+  var store = {
+    get: function(k){ try{ return JSON.parse(localStorage.getItem(k)); }catch(e){ return null; } },
+    set: function(k,v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
+  };
+  var params = new URLSearchParams(location.search);
+  var trackingOn = /^https:\/\//.test(CONFIG.TRACKING_URL);
+  $("yr").textContent = new Date().getFullYear();
+
+  function newId(){
+    var a = new Uint8Array(8); (window.crypto || window.msCrypto).getRandomValues(a);
+    return Array.prototype.map.call(a, function(b){ return b.toString(36); }).join("").slice(0,12);
+  }
+
+  /* where she came from (first visit wins) */
+  var attr = store.get("hwl_attr");
+  if (!attr) {
+    attr = {
+      utm_source: params.get("utm_source") || "", utm_medium: params.get("utm_medium") || "",
+      utm_campaign: params.get("utm_campaign") || "", utm_content: params.get("utm_content") || "",
+      utm_term: params.get("utm_term") || "",
+      from_meta_ad: (params.has("fbclid") || params.get("fb") === "1") ? "yes" : "",
+      referrer: params.get("ref") || (document.referrer.indexOf(location.host) < 0 ? document.referrer : ""),
+      landing_url: location.href.split("#")[0]
+    };
+    store.set("hwl_attr", attr);
+  }
+
+  var leadId = params.get("id") || store.get("hwl_lead");
+  var firstName = store.get("hwl_name") || "";
+  if (params.get("id")) store.set("hwl_lead", leadId);
+
+  var video = $("video");
+  var furthest = 0, watched = 0, lastT = null, started = false, finished = false, loaded = false;
+  var sentMarks = {};
+
+  function send(event, extra){
+    if (!trackingOn || !leadId) return;
+    var dur = isFinite(video.duration) ? video.duration : 0;
+    var data = {
+      event: event, lead_id: leadId,
+      furthest_seconds: Math.round(furthest), watched_seconds: Math.round(watched),
+      duration_seconds: Math.round(dur),
+      furthest_percent: dur ? Math.min(100, Math.round(furthest / dur * 100)) : 0,
+      page: location.href.split("#")[0],
+      device: /Mobi|Android|iPhone/i.test(navigator.userAgent) ? "mobile" : "desktop"
+    };
+    if (extra) for (var k in extra) data[k] = extra[k];
+    var body = JSON.stringify(data);
+    try { if (navigator.sendBeacon && navigator.sendBeacon(CONFIG.TRACKING_URL, new Blob([body], {type:"text/plain;charset=utf-8"}))) return; } catch(e){}
+    try { fetch(CONFIG.TRACKING_URL, {method:"POST", mode:"no-cors", keepalive:true, headers:{"Content-Type":"text/plain;charset=utf-8"}, body:body}); } catch(e){}
+  }
+  function pixel(type, name, data){ if (window.fbq) fbq(type, name, data || {}); }
+
+  function loadVideo(){
+    if (loaded) return; loaded = true;
+    var src = CONFIG.VIDEO_URL;
+    if (!/\.m3u8($|\?)/.test(src) || video.canPlayType("application/vnd.apple.mpegurl")) { video.src = src; return; }
+    var s = document.createElement("script");
+    s.src = "https://cdn.jsdelivr.net/npm/hls.js@1/dist/hls.min.js";
+    s.onload = function(){
+      if (window.Hls && Hls.isSupported()) { var h = new Hls({maxBufferLength:30}); h.loadSource(src); h.attachMedia(video); }
+      else video.src = src;
+    };
+    document.head.appendChild(s);
+  }
+
+  function unlock(isReturn){
+    document.body.classList.add("unlocked");
+    if (firstName) $("nameSlot").textContent = ", " + firstName;
+    $("bookBtn").href = CONFIG.BOOKING_URL;
+    loadVideo();
+    window.scrollTo(0,0);
+    if (isReturn) send("return_visit");
+    var marks = store.get("hwl_marks_" + leadId) || [];
+    for (var i = 0; i < marks.length; i++) sentMarks[marks[i]] = true;
+    var saved = store.get("hwl_pos_" + leadId);
+    if (saved && saved > 60) {
+      $("resumeAt").textContent = Math.floor(saved/60) + ":" + ("0" + Math.floor(saved%60)).slice(-2);
+      $("resume").style.display = "block";
+      $("resumeBtn").onclick = function(){ video.currentTime = saved; video.play(); $("resume").style.display = "none"; };
+    }
+  }
+
+  if (leadId) unlock(true);
+
+  $("signup").addEventListener("submit", function(e){
+    e.preventDefault();
+    var email = $("email").value.trim(), answer = $("answer").value.trim(), err = $("err");
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { err.textContent = "That email doesn't look quite right."; $("email").focus(); return; }
+    if (answer.length < 2) { err.textContent = "Tell me what you'd love your socials to do, even one line is perfect."; $("answer").focus(); return; }
+    if (!$("consent").checked) { err.textContent = "Tick the box so I can send you the training."; return; }
+    err.textContent = "";
+    leadId = newId();
+    store.set("hwl_lead", leadId);
+    var data = { email: email, answer: answer };
+    for (var k in attr) data[k] = attr[k];
+    send("signup", data);
+    pixel("track", "Lead", {content_name: "Free masterclass"});
+    unlock(false);
+  });
+
+  video.addEventListener("play", function(){ lastT = video.currentTime; if (!started) { started = true; send("play"); } });
+  video.addEventListener("seeking", function(){ lastT = null; });
+  video.addEventListener("seeked", function(){ lastT = video.currentTime; });
+  video.addEventListener("timeupdate", function(){
+    var t = video.currentTime;
+    if (lastT !== null && !video.paused) {
+      var d = t - lastT;
+      if (d > 0 && d < 2) { watched += d; if (t > furthest) furthest = t; }   // real watching only, not skipping
+    }
+    lastT = t;
+    if (Math.floor(t) % 5 === 0) store.set("hwl_pos_" + leadId, t);
+    if (!video.duration || !isFinite(video.duration)) return;
+    var pct = Math.floor(furthest / video.duration * 100);
+    var mark = Math.floor(pct / 5) * 5;
+    if (mark >= 5 && !sentMarks[mark]) {
+      sentMarks[mark] = true;
+      store.set("hwl_marks_" + leadId, Object.keys(sentMarks).map(Number));
+      send("progress", {mark: mark});
+      if (mark === 50) pixel("trackCustom", "Watched50");
+    }
+    if (!finished && pct >= 95) { finished = true; send("finished"); pixel("trackCustom", "WatchedTraining"); }
+  });
+  video.addEventListener("ended", function(){
+    if (!finished) { finished = true; furthest = video.duration; send("finished"); pixel("trackCustom", "WatchedTraining"); }
+  });
+  document.addEventListener("visibilitychange", function(){
+    if (document.visibilityState === "hidden" && started) { store.set("hwl_pos_" + leadId, video.currentTime); send("left_page"); }
+  });
+
+  $("bookBtn").addEventListener("click", function(){
+    send("book_click");
+    pixel("trackCustom", "BookCallClick");
+  });
+})();
+</script>
+</body>
+</html>
